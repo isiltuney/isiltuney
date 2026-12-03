@@ -6,7 +6,7 @@ I'm an aspiring QA engineer who is passionate about software quality and is lear
 
 ## What I Do
 - **UI Automation:** Java, Selenium, Cucumber, JUnit, Maven, Page Object Model
-- **API Testing:** Postman, Newman
+- **API Testing:** Postman 
 - **Database Testing:** MySQL, JDBC with Java
 - **Process:** Test management with Jira and Zephyr
 
@@ -28,7 +28,7 @@ Yazılım kalitesine ilgi duyan, Java ile test otomasyonu öğrenen bir QA aday�
 
 ## Neler yapıyorum
 - **UI otomasyon:** Java, Selenium, Cucumber, JUnit, Maven, Page Object Model
-- **API testi:** Postman, Newman
+- **API testi:** Postman 
 - **Veritabanı testi:** MySQL, Java ile JDBC
 - **Süreç:** Jira ve Zephyr ile test yönetimi
 
